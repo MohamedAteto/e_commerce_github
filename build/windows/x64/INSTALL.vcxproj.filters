@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Muhammed.Hossny\Desktop\Flutter Projects\e_commerce_github\build\windows\x64\CMakeFiles\e2d7ecfc2feb72d85f4cb19bdbf71993\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5E82EF46-2D88-312C-8103-C1CEE6CF8752}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

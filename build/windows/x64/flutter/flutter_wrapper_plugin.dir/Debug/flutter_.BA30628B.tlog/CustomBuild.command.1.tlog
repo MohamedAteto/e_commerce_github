@@ -1,0 +1,10 @@
+^C:\USERS\MUHAMMED.HOSSNY\DESKTOP\FLUTTER PROJECTS\E_COMMERCE_GITHUB\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/Muhammed.Hossny/Desktop/Flutter Projects/e_commerce_github/windows" "-BC:/Users/Muhammed.Hossny/Desktop/Flutter Projects/e_commerce_github/build/windows/x64" --check-stamp-file "C:/Users/Muhammed.Hossny/Desktop/Flutter Projects/e_commerce_github/build/windows/x64/flutter/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

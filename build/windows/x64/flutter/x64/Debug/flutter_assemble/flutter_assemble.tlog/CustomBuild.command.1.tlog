@@ -1,0 +1,28 @@
+^C:\USERS\MUHAMMED.HOSSNY\DESKTOP\FLUTTER PROJECTS\E_COMMERCE_GITHUB\BUILD\WINDOWS\X64\CMAKEFILES\36EB60DC84169240B67F69231C51DCE1\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E env FLUTTER_ROOT=C:\Users\Muhammed.Hossny\Desktop\Flutter\flutter "PROJECT_DIR=C:\Users\Muhammed.Hossny\Desktop\Flutter Projects\e_commerce_github" FLUTTER_ROOT=C:\Users\Muhammed.Hossny\Desktop\Flutter\flutter "FLUTTER_EPHEMERAL_DIR=C:\Users\Muhammed.Hossny\Desktop\Flutter Projects\e_commerce_github\windows\flutter\ephemeral" "PROJECT_DIR=C:\Users\Muhammed.Hossny\Desktop\Flutter Projects\e_commerce_github" "FLUTTER_TARGET=C:\Users\Muhammed.Hossny\Desktop\Flutter Projects\e_commerce_github\lib\main.dart" DART_DEFINES=RkxVVFRFUl9CVUlMRF9OQU1FPTEuMC4w,RkxVVFRFUl9CVUlMRF9OVU1CRVI9MQ==,RkxVVFRFUl9WRVJTSU9OPTMuNDcuOA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049NzM3YmE4Zjg4NQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049Y2Y2MzZiMWRmYg==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMy43 DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false "PACKAGE_CONFIG=C:\Users\Muhammed.Hossny\Desktop\Flutter Projects\e_commerce_github\.dart_tool\package_config.json" C:/Users/Muhammed.Hossny/Desktop/Flutter/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\MUHAMMED.HOSSNY\DESKTOP\FLUTTER PROJECTS\E_COMMERCE_GITHUB\BUILD\WINDOWS\X64\CMAKEFILES\89E480ECB52DBE2A15EF4F854F37AA40\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\MUHAMMED.HOSSNY\DESKTOP\FLUTTER PROJECTS\E_COMMERCE_GITHUB\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/Muhammed.Hossny/Desktop/Flutter Projects/e_commerce_github/windows" "-BC:/Users/Muhammed.Hossny/Desktop/Flutter Projects/e_commerce_github/build/windows/x64" --check-stamp-file "C:/Users/Muhammed.Hossny/Desktop/Flutter Projects/e_commerce_github/build/windows/x64/flutter/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,47 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{1965B2D7-5907-35E9-9849-1709FD1F5036}"
+	ProjectSection(ProjectDependencies) = postProject
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA} = {A3F947D9-B919-3640-875D-CFD0F0832BDA}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "INSTALL", "INSTALL.vcxproj", "{3FDFBA3C-69F9-353E-A363-88F16C2246C5}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1965B2D7-5907-35E9-9849-1709FD1F5036} = {1965B2D7-5907-35E9-9849-1709FD1F5036}
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA} = {A3F947D9-B919-3640-875D-CFD0F0832BDA}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "..\..\..\\ZERO_CHECK.vcxproj", "{A3F947D9-B919-3640-875D-CFD0F0832BDA}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Profile|x64 = Profile|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1965B2D7-5907-35E9-9849-1709FD1F5036}.Debug|x64.ActiveCfg = Debug|x64
+		{1965B2D7-5907-35E9-9849-1709FD1F5036}.Debug|x64.Build.0 = Debug|x64
+		{1965B2D7-5907-35E9-9849-1709FD1F5036}.Profile|x64.ActiveCfg = Profile|x64
+		{1965B2D7-5907-35E9-9849-1709FD1F5036}.Profile|x64.Build.0 = Profile|x64
+		{1965B2D7-5907-35E9-9849-1709FD1F5036}.Release|x64.ActiveCfg = Release|x64
+		{1965B2D7-5907-35E9-9849-1709FD1F5036}.Release|x64.Build.0 = Release|x64
+		{3FDFBA3C-69F9-353E-A363-88F16C2246C5}.Debug|x64.ActiveCfg = Debug|x64
+		{3FDFBA3C-69F9-353E-A363-88F16C2246C5}.Profile|x64.ActiveCfg = Profile|x64
+		{3FDFBA3C-69F9-353E-A363-88F16C2246C5}.Release|x64.ActiveCfg = Release|x64
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA}.Debug|x64.ActiveCfg = Debug|x64
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA}.Debug|x64.Build.0 = Debug|x64
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA}.Profile|x64.ActiveCfg = Profile|x64
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA}.Profile|x64.Build.0 = Profile|x64
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA}.Release|x64.ActiveCfg = Release|x64
+		{A3F947D9-B919-3640-875D-CFD0F0832BDA}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF183870-F2D1-3E03-9DC3-F18113A88523}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

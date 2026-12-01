@@ -1,0 +1,1 @@
+ C:\\Users\\Muhammed.Hossny\\Desktop\\Flutter\ Projects\\e_commerce_github\\.dart_tool\\flutter_build\\35365972fb5a8babacba8774941c1cfe\\native_assets.json: 
